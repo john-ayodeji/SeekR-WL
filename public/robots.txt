@@ -1,0 +1,6 @@
+# robots.txt for SeekR
+User-agent: *
+Allow: /
+
+# Advertise the sitemap (served by Next at /sitemap.xml)
+Sitemap: /sitemap.xml

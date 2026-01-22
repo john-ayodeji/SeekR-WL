@@ -1,0 +1,21 @@
+{
+  "name": "SeekR — The Fastest, Privacy‑First Search",
+  "short_name": "SeekR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6f1cd7",
+  "description": "SeekR is coming soon. The fastest search engine built for speed and simplicity.",
+  "icons": [
+    {
+      "src": "/favicon (3).png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon (3).png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
